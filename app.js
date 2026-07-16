@@ -1,4 +1,3 @@
-// app.js
 document.addEventListener("DOMContentLoaded", () => {
   renderNavbar();
   renderHeroAndSections();
@@ -9,9 +8,10 @@ document.addEventListener("DOMContentLoaded", () => {
   setupScrollAnimations();
 });
 
+// Generador centralizado de URLs de WhatsApp con formato pro
 function getWhatsAppUrl(msg = "") {
-  const text = msg || `Hola, me interesa agendar un espacio en el Loft.`;
-  return `https://wa.me/${CONFIG.business.phone}?text=${encodeURIComponent(text)}`;
+  const baseText = msg || `Hola, me interesa agendar un espacio exclusivo en el Loft.`;
+  return `https://wa.me/${CONFIG.business.phone}?text=${encodeURIComponent(baseText)}`;
 }
 
 function renderNavbar() {
@@ -25,7 +25,7 @@ function renderNavbar() {
 
   const navCta = document.getElementById("nav-cta");
   navCta.innerText = CONFIG.navbar.ctaText;
-  navCta.href = getWhatsAppUrl("Hola, quiero agendar mi cita.");
+  navCta.href = getWhatsAppUrl("Hola, me encantaría agendar una cita para consentirme hoy mismo.");
 }
 
 function renderHeroAndSections() {
@@ -33,23 +33,23 @@ function renderHeroAndSections() {
   document.getElementById("hero-subtitle").innerText = CONFIG.hero.subtitle;
   document.getElementById("hero-img").src = CONFIG.hero.image;
   
+  // CTA 1 del Hero direcciona directamente al canal de reservas de WA
   const cta1 = document.getElementById("hero-cta-1");
   cta1.innerText = CONFIG.hero.ctaText1;
-  cta1.href = "#servicios";
+  cta1.href = getWhatsAppUrl("Hola, vengo de ver su sitio web y me gustaría reservar una cita general.");
 
-  const cta2 = document.getElementById("hero-cta-2");
-  cta2.innerText = CONFIG.hero.ctaText2;
-  cta2.href = "#contacto";
-  
-  // Pestañas (Split original)
+  // Secciones Divididas con conversión a WhatsApp directa
   document.getElementById("split-title").innerText = CONFIG.splitBanner.title;
   document.getElementById("split-subtitle").innerText = CONFIG.splitBanner.subtitle;
   document.getElementById("split-img").src = CONFIG.splitBanner.image;
+  const splitCtaLashes = document.getElementById("split-cta-lashes");
+  splitCtaLashes.href = getWhatsAppUrl("Hola, me interesa agendar un diseño de *Pestañas Premium*.");
 
-  // === AGREGA ESTAS LÍNEAS AQUÍ PARA RENDERIZAR LAS UÑAS ===
   document.getElementById("split-title-nails").innerText = CONFIG.splitBannerNails.title;
   document.getElementById("split-subtitle-nails").innerText = CONFIG.splitBannerNails.subtitle;
   document.getElementById("split-img-nails").src = CONFIG.splitBannerNails.image;
+  const splitCtaNails = document.getElementById("split-cta-nails");
+  splitCtaNails.href = getWhatsAppUrl("Hola, me gustaría reservar un espacio para un diseño de *Uñas Esculturales*.");
 }
 
 function renderServices() {
@@ -68,10 +68,10 @@ function renderServices() {
             <p class="text-muted small lh-lg mb-4">${service.desc}</p>
           </div>
           <div>
-            <div class="d-flex justify-content-between align-items-center pt-2 border-top border-light-subtle">
+            <div class="d-flex justify-content-between align-items-center pt-3 border-top border-light-subtle">
               <span class="menu-price">${service.price}</span>
               <a href="${getWhatsAppUrl(service.waMessage)}" target="_blank" class="text-dark text-uppercase tracking-wider small fw-bold text-decoration-none">
-                AGENDAR <i class="bi bi-arrow-right small ms-1"></i>
+                AGENDAR <i class="bi bi-whatsapp ms-1 text-success"></i>
               </a>
             </div>
           </div>
@@ -135,8 +135,9 @@ function setupWhatsAppWidget() {
   document.addEventListener("click", () => popup.classList.remove("show"));
   popup.addEventListener("click", (e) => e.stopPropagation());
 
-  cta.href = getWhatsAppUrl("Hola, deseo consultar los horarios disponibles para agendar en el Loft.");
+  cta.href = getWhatsAppUrl("Hola, deseo consultar los horarios disponibles para agendar una sesión personalizada.");
 
+  // Disparador elegante con retraso de 5 segundos
   setTimeout(() => {
     if (!popup.classList.contains("show")) popup.classList.add("show");
   }, 5000);

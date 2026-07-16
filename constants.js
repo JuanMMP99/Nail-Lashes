@@ -51,15 +51,15 @@ const CONFIG = {
       {
         name: "Lifting de Pestañas",
         category: "PESTAÑAS",
-        image: "/img/lifting.jpg",
+        image: "/img/lifting.jpeg",
         desc: "Curvatura y elevación precisa desde la raíz para maximizar tus pestañas naturales sin extensiones.",
-        price: "$450.00",
+        price: "$150.00",
         waMessage: "Hola, quiero reservar una cita para *Lifting de Pestañas*."
       },
       {
         name: "Brow Lamination",
         category: "CEJAS",
-        image: "/img/brow.jpg",
+        image: "/img/brow.jpeg",
         desc: "Rediseño e hidratación semipermanente de cejas para un efecto orgánico, tupido y perfectamente ordenado.",
         price: "$400.00",
         waMessage: "Hola, quiero reservar una cita para *Brow Lamination*."
@@ -67,31 +67,31 @@ const CONFIG = {
       {
         name: "Uñas Acrílicas",
         category: "UÑAS",
-        image: "/img/acrilicas.jpg", 
+        image: "/img/acrilicas.jpeg", 
         desc: "Set estructural premium esculpido con acabados de alta costura, simetría perfecta y durabilidad extrema.",
-        price: "$650.00+",
+        price: "$300.00+",
         waMessage: "Hola, quiero reservar una cita para *Uñas Acrílicas*."
       },
       {
         name: "Aplicación de Ruber",
         category: "UÑAS",
-        image: "/img/ruber.jpg", 
+        image: "/img/ruber.jpeg", 
         desc: "Capa de nivelación y arquitectura molecular para proteger, engrosar y dar balance estético a tu uña natural.",
-        price: "$350.00",
+        price: "$180.00",
         waMessage: "Hola, quiero agendar una *Aplicación de Ruber*."
       },
       {
         name: "Gel Semipermanente",
         category: "UÑAS",
-        image: "/img/gel.jpg",
+        image: "/img/gel.jpeg",
         desc: "Esmaltado de alta resistencia con pigmentación pura y brillo espejo impecable hasta por 21 días.",
-        price: "$250.00",
+        price: "$150.00",
         waMessage: "Hola, quiero un set de *Gel Semipermanente*."
       },
       {
         name: "Manicura Rusa",
         category: "UÑAS",
-        image: "/img/rusa.jpg",
+        image: "/img/rusa.jpeg",
         desc: "Limpieza profunda con torno de precisión en zona de cutícula para un acabado limpio, perfecto y duradero.",
         price: "$220.00",
         waMessage: "Hola, me interesa agendar una *Manicura Rusa*."
@@ -99,15 +99,15 @@ const CONFIG = {
       {
         name: "Pedicura Premium",
         category: "UÑAS",
-        image: "/img/pedicura.jpg",
+        image: "/img/pedicura.jpeg",
         desc: "Tratamiento de renovación podal integral con exfoliación orgánica, remoción de asperezas y esmaltado.",
-        price: "$350.00",
+        price: "$250.00",
         waMessage: "Hola, quiero una cita de *Pedicura Premium*."
       },
       {
         name: "Acripie",
         category: "UÑAS",
-        image: "/img/acripie.jpg",
+        image: "/img/acripie.jpeg",
         desc: "Reconstrucción estética milimétrica sobre las uñas de los pies utilizando polímeros de alta resistencia.",
         price: "$320.00",
         waMessage: "Hola, me interesa el servicio de *Acripie*."

@@ -2,7 +2,7 @@
 const CONFIG = {
   business: {
     name: "The Lash & Nail Loft",
-    phone: "521234567890",
+    phone: "9514990142",
     address: "Av. Principal #789, San Felipe del Agua, Oaxaca, Oax.",
     mapIframe: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.761!2d-96.723456!3d17.065432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDAzJzU1LjYiTiA5Nsw0MycxMi40Ilc!5e0!3m2!1ses-419!2smx!4v1710000000000!5m2!1ses-419!2smx",
     schedule: "Lunes a Sábado: 9:00 AM - 8:00 PM",

@@ -13,7 +13,7 @@ const CONFIG = {
   },
 
   navbar: {
-    brand: "THE LOFT",
+    brand: "Lai Beauty",
     links: [
       { name: "Pestañas", url: "#mirada" },
       { name: "Uñas", url: "#uñas" },

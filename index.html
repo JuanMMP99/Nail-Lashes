@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lash & Nail Loft | High-End Premium Salon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Widget de WhatsApp Automatizado con el diseño redondeado anterior -->
+  <div class="whatsapp-container" id="wa-widget">
+    <div class="wa-popup shadow" id="wa-popup">
+      <div class="wa-popup-header d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-2">
+          <div class="wa-avatar"><i class="bi bi-stars"></i></div>
+          <div>
+            <h6 class="m-0 fw-bold" id="wa-title-business">The Loft</h6>
+            <span class="wa-status">Línea de citas</span>
+          </div>
+        </div>
+        <button class="btn-close btn-close-white btn-sm" id="close-popup" aria-label="Cerrar"></button>
+      </div>
+      <div class="wa-popup-body">
+        <div class="wa-bubble">
+          <p class="m-0">✨ ¡Hola, bella! Bienvenido a The Loft. ¿Te gustaría agendar una cita de uñas o pestañas para hoy? Escríbeme aquí.</p>
+        </div>
+      </div>
+      <div class="wa-popup-footer p-3 bg-white border-top">
+        <a href="#" class="btn btn-wa w-100 fw-medium d-flex align-items-center justify-content-center gap-2 py-2" id="wa-widget-btn" target="_blank">
+          <i class="bi bi-whatsapp"></i> Chatear por WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <button class="whatsapp-btn shadow-sm" id="wa-trigger" aria-label="WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+      <span class="btn-text">Agendar Cita</span>
+    </button>
+  </div>
+
+  <!-- Barra de Navegación -->
+  <nav class="navbar navbar-expand-lg sticky-top bg-loft-dark py-3 navbar-dark border-bottom border-secondary">
+    <div class="container-fluid px-lg-5">
+      <a class="navbar-brand tracking-widest text-white fw-bold fs-4" href="#" id="brand-logo">THE LOFT</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#loftNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="loftNav">
+        <ul class="navbar-nav mx-auto align-items-center mb-2 mb-lg-0" id="navbar-links">
+          <!-- Dinámico -->
+        </ul>
+        <a href="#contacto" class="btn btn-loft-white text-uppercase tracking-wider px-4" id="nav-cta">AGENDAR</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero-full container-fluid p-0 position-relative">
+    <div class="row g-0 align-items-center h-100">
+      <div class="col-md-7 h-100 overflow-hidden position-relative animate-box zoom-in-crop">
+        <img src="" id="hero-img" alt="Make a Statement Loft" class="hero-img-src">
+      </div>
+      <div class="col-md-5 h-100 d-flex flex-column justify-content-center align-items-start px-4 px-lg-5 bg-loft-light text-start text-box-space">
+        <div class="animate-box fade-in-up">
+          <h1 class="serif-title display-3 fw-bold mb-3 tracking-wide" id="hero-title">Cargando...</h1>
+          <p class="text-subtitle-loft text-uppercase tracking-widest mb-5" id="hero-subtitle">Cargando...</p>
+          <div class="d-flex flex-column sm-flex-row gap-3 w-100">
+            <a href="#servicios" class="btn btn-loft-dark text-uppercase tracking-wider py-3 px-4 text-center text-white" id="hero-cta-1">Cargando...</a>
+            <a href="#contacto" class="btn btn-loft-outline text-uppercase tracking-wider py-3 px-4 text-center" id="hero-cta-2">Cargando...</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SPLIT BANNER -->
+  <section id="mirada" class="container-fluid p-0 position-relative banner-split-section bg-loft-dark overflow-hidden">
+    <div class="row g-0 align-items-center h-100">
+      <div class="col-md-5 order-2 order-md-1 d-flex flex-column justify-content-center p-5 text-start h-100 text-white z-index-2">
+        <div class="animate-box fade-in-up">
+          <h2 class="serif-title display-2 fw-semibold tracking-wide m-0" id="split-title">Cargando...</h2>
+          <p class="tracking-widest small text-secondary text-uppercase mt-2 mb-4" id="split-subtitle">Cargando...</p>
+          <a href="#servicios" class="btn btn-loft-white text-uppercase tracking-wider py-2 px-4 align-self-start">Ver Menú</a>
+        </div>
+      </div>
+      <div class="col-md-7 order-1 order-md-2 h-100 overflow-hidden position-relative animate-box zoom-in-crop">
+        <img src="" id="split-img" alt="Eyelashes Premium Section" class="split-img-src">
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT BANNER (UÑAS) -->
+  <section id="uñas" class="container-fluid p-0 position-relative banner-split-section bg-loft-light overflow-hidden">
+    <div class="row g-0 align-items-center h-100">
+      <div class="col-md-7 h-100 overflow-hidden position-relative animate-box zoom-in-crop">
+        <img src="" id="split-img-nails" alt="Nails Premium Section" class="split-img-src">
+      </div>
+      <div class="col-md-5 d-flex flex-column justify-content-center p-5 text-start h-100 text-dark z-index-2">
+        <div class="animate-box fade-in-up">
+          <h2 class="serif-title display-2 fw-semibold tracking-wide m-0" id="split-title-nails">Cargando...</h2>
+          <p class="tracking-widest small text-muted text-uppercase mt-2 mb-4" id="split-subtitle-nails">Cargando...</p>
+          <a href="#servicios" class="btn btn-loft-dark text-uppercase tracking-wider py-2 px-4 align-self-start">Ver Diseños</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="py-100 bg-white">
+    <div class="container-fluid px-lg-5">
+      <div class="text-center mb-5 animate-box fade-in-up">
+        <h2 class="display-3 serif-title tracking-wide" id="services-title">NUESTRO MENÚ</h2>
+        <p class="text-uppercase tracking-widest text-muted small" id="services-subtitle">Cargando...</p>
+      </div>
+      <div class="row g-4" id="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- FAQS -->
+  <section id="faqs" class="py-100 bg-loft-light border-top">
+    <div class="container max-w-700">
+      <div class="text-center mb-5 animate-box fade-in-up">
+        <h2 class="display-4 serif-title tracking-wide">EL CONOCIMIENTO</h2>
+        <p class="text-uppercase tracking-widest text-muted small">Preguntas frecuentes y mantenimiento</p>
+      </div>
+      <div class="accordion accordion-flush" id="faqAccordion"></div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="container-fluid p-0 bg-loft-dark text-white overflow-hidden">
+    <div class="row g-0 align-items-stretch">
+      <div class="col-lg-5 p-5 d-flex flex-column justify-content-between text-start animate-box fade-in-up">
+        <div>
+          <span class="text-uppercase tracking-widest text-secondary small d-block mb-3">VIVE LA EXPERIENCIA</span>
+          <h2 class="serif-title display-4 text-white mb-4">Reserva un espacio en nuestra agenda</h2>
+          <p class="text-secondary lh-lg mb-5">Nuestros tiempos de atención están minuciosamente calculados para ofrecerte una experiencia relajada y un acabado perfecto. Escríbenos vía WhatsApp para confirmar tu espacio.</p>
+        </div>
+        <div class="contact-card-loft p-4 border border-secondary bg-transparent">
+          <p class="mb-3 d-flex align-items-center gap-3"><i class="bi bi-geo-alt"></i> <span class="small text-secondary" id="contact-address"></span></p>
+          <p class="mb-3 d-flex align-items-center gap-3"><i class="bi bi-telephone"></i> <span class="small text-secondary" id="contact-phone"></span></p>
+          <p class="mb-0 d-flex align-items-center gap-3"><i class="bi bi-clock"></i> <span class="small text-secondary" id="contact-schedule"></span></p>
+        </div>
+      </div>
+      <div class="col-lg-7 position-relative min-h-400">
+        <iframe id="contact-map" src="" width="100%" height="100%" style="border:0; min-height: 450px;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-loft-dark text-secondary py-5 border-top border-secondary">
+    <div class="container text-center">
+      <div class="d-flex justify-content-center gap-4 mb-4" id="footer-socials"></div>
+      <p class="small text-uppercase tracking-widest m-0">&copy; <span id="year"></span> <span id="footer-brand"></span>. DISEÑADO PARA DAR CONFIANZA.</p>
+    </div>
+  </footer>
+
+  <script src="constants.js"></script>
+  <script src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

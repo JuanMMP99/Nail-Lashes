@@ -1,0 +1,209 @@
+:root {
+  --loft-dark: #1a1a1c;
+  --loft-light: #e5e5e7;
+  --text-dark: #111111;
+  --text-muted-loft: #666666;
+  --white: #ffffff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .serif-title {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -1px;
+}
+
+.bg-loft-dark { background-color: var(--loft-dark) !important; }
+.bg-loft-light { background-color: var(--loft-light) !important; }
+.tracking-widest { letter-spacing: 3px !important; }
+.tracking-wide { letter-spacing: 1px !important; }
+.max-w-700 { max-width: 700px; }
+.py-100 { padding: 100px 0; }
+.min-h-400 { min-height: 400px; }
+
+/* Botones Rectangulares Principales */
+.btn-loft-dark {
+  background-color: var(--loft-dark);
+  color: var(--white) !important;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  padding: 15px 35px;
+  border-radius: 0 !important;
+  transition: opacity 0.3s ease;
+}
+.btn-loft-dark:hover { opacity: 0.9; }
+
+.btn-loft-white {
+  background-color: var(--white);
+  color: var(--loft-dark) !important;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  padding: 15px 35px;
+  border-radius: 0 !important;
+  transition: background-color 0.3s ease;
+}
+.btn-loft-white:hover { background-color: var(--loft-light); }
+
+.btn-loft-outline {
+  background-color: transparent;
+  color: var(--loft-dark) !important;
+  border: 1px solid var(--loft-dark);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  padding: 15px 35px;
+  border-radius: 0 !important;
+  transition: all 0.3s ease;
+}
+.btn-loft-outline:hover {
+  background-color: var(--loft-dark);
+  color: var(--white) !important;
+}
+
+/* Navbar */
+.navbar-brand { letter-spacing: 4px !important; }
+.nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.nav-link:hover { color: var(--white) !important; }
+
+/* Hero */
+.hero-full { height: calc(100vh - 70px); min-height: 600px; }
+.hero-img-src { width: 100%; height: 100%; object-fit: cover; }
+.text-subtitle-loft { font-size: 0.85rem; color: var(--text-muted-loft); line-height: 1.8; }
+
+/* Banner Split */
+.banner-split-section { height: 75vh; min-height: 500px; }
+.split-img-src { width: 100%; height: 100%; object-fit: cover; }
+.z-index-2 { z-index: 2; }
+
+/* Menú */
+.loft-menu-card { border-bottom: 1px solid rgba(0, 0, 0, 0.1) !important; transition: border-color 0.3s ease; }
+.loft-menu-card:hover { border-color: var(--loft-dark) !important; }
+.menu-category { font-size: 0.65rem; color: var(--text-muted-loft); letter-spacing: 2px; }
+.menu-name { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; }
+.menu-price { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 500; }
+
+/* FAQs */
+.accordion-button { font-family: 'Playfair Display', serif; font-size: 1.35rem; color: var(--loft-dark) !important; background-color: transparent !important; padding: 26px 0; box-shadow: none !important; }
+.accordion-item { border-bottom: 1px solid rgba(0, 0, 0, 0.15) !important; background: transparent; }
+.accordion-body { padding: 0 0 26px 0; color: var(--text-muted-loft); font-size: 0.9rem; line-height: 1.8; }
+
+/* Contacto */
+.contact-card-loft { border-radius: 0; background-color: transparent; }
+.text-secondary { color: #a0a0a5 !important; }
+
+/* TRANSICIONES DINÁMICAS NATIVAS POR SCROLL */
+.animate-box {
+  opacity: 0;
+  transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+.animate-box.fade-in-up { transform: translateY(40px); }
+.animate-box.zoom-in-crop img { transform: scale(1.15); transition: transform 1.6s cubic-bezier(0.16, 1, 0.3, 1); }
+
+.animate-box.is-visible { opacity: 1; }
+.animate-box.fade-in-up.is-visible { transform: translateY(0); }
+.animate-box.zoom-in-crop.is-visible img { transform: scale(1); }
+
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+
+/* ==================== BOTÓN WHATSAPP PILL BUTTON (ESTILO ANTERIOR) ==================== */
+.whatsapp-container {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.whatsapp-btn {
+  background-color: var(--loft-dark);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  height: 50px;
+  padding: 0 24px;
+  border-radius: 25px; /* Bordes ovalados del diseño anterior */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.whatsapp-btn i { font-size: 1.2rem; }
+
+.whatsapp-btn .btn-text {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: max-width 0.3s ease-in-out, opacity 0.2s;
+  opacity: 0;
+}
+
+/* Efecto hover que expande el texto */
+.whatsapp-container:hover .whatsapp-btn .btn-text {
+  max-width: 130px;
+  opacity: 1;
+}
+
+.wa-popup {
+  width: 300px;
+  background-color: var(--loft-light);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  transform: scale(0.9) translateY(15px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.wa-popup.show {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.wa-popup-header { background-color: var(--loft-dark); color: var(--white); padding: 15px; }
+.wa-avatar {
+  width: 34px;
+  height: 34px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+}
+.wa-status { font-size: 0.65rem; opacity: 0.8; display: block; }
+.wa-popup-body {
+  padding: 18px;
+  background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png');
+  background-size: contain;
+}
+.wa-bubble { background-color: var(--white); border-radius: 12px; padding: 12px; font-size: 0.8rem; color: var(--text-dark); line-height: 1.4; }
+.btn-wa { background-color: #25d366; color: var(--white); border-radius: 50px; }
+.btn-wa:hover { background-color: #20ba5a; color: var(--white); }

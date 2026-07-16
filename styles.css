@@ -4,7 +4,7 @@
   --text-dark: #1c1c1e;
   --text-muted-loft: #76767d;
   --white: #ffffff;
-  --gold-accent: #c5a880; /* Un sutil tono oro para aumentar el valor percibido visualmente */
+  --gold-accent: #c5a880;
 }
 
 body {
@@ -28,7 +28,7 @@ h1, h2, h3, .serif-title {
 .py-100 { padding: 120px 0; }
 .min-h-400 { min-height: 450px; }
 
-/* Botones Rectangulares Principales - Alta Costura */
+/* Botones Premium */
 .btn-loft-dark {
   background-color: var(--loft-dark);
   color: var(--white) !important;
@@ -89,43 +89,81 @@ h1, h2, h3, .serif-title {
 }
 .nav-link:hover { color: var(--gold-accent) !important; }
 
-/* Hero */
-.hero-full { height: calc(100vh - 80px); min-height: 650px; }
-.hero-img-src { width: 100%; height: 100%; object-fit: cover; }
-.text-subtitle-loft { font-size: 0.85rem; color: var(--text-muted-loft); line-height: 1.8; }
-
-/* Banner Split */
-.banner-split-section { height: 80vh; min-height: 550px; }
-.split-img-src { width: 100%; height: 100%; object-fit: cover; }
-.z-index-2 { z-index: 2; }
-
-/* Legibilidad Perfecta sobre Imágenes en Móvil */
-.image-container-overlay::after {
-  content: "";
+/* Escritorio: Contenedores Estructurales */
+.hero-full { height: calc(100vh - 80px); min-height: 650px; position: relative; }
+.hero-bg-wrapper, .split-bg-wrapper {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(to bottom, rgba(17, 17, 18, 0.2) 0%, rgba(17, 17, 18, 0.6) 100%);
-  opacity: 0;
-  transition: opacity 0.4s ease;
-  pointer-events: none;
   z-index: 1;
 }
+.hero-bg-wrapper img, .split-bg-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
-/* Menú de Servicios */
+/* Desktop Setup: Imagen a la izquierda, Texto a la derecha en Hero */
+@media (min-width: 768px) {
+  .hero-bg-wrapper {
+    width: 58.33333%; /* Equivalente a col-md-7 */
+  }
+  .split-bg-wrapper {
+    width: 58.33333%;
+    left: auto;
+    right: 0;
+  }
+  #uñas .split-bg-wrapper {
+    left: 0;
+    right: auto;
+  }
+}
+
+.hero-mobile-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(17, 17, 18, 0.4) 0%, rgba(17, 17, 18, 0.85) 100%);
+  opacity: 0; /* Desactivado en desktop */
+  transition: opacity 0.3s ease;
+  z-index: 2;
+}
+
+.banner-split-section { height: 80vh; min-height: 550px; position: relative; }
+.z-index-2 { z-index: 2; }
+
+/* NUEVAS TARJETAS DE SERVICIO CON IMAGEN */
+.service-img-container {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 20px;
+}
+.service-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.loft-menu-card:hover .service-card-img {
+  transform: scale(1.08);
+}
 .loft-menu-card { 
   border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important; 
   transition: all 0.4s ease; 
+  background-color: transparent;
 }
 .loft-menu-card:hover { 
-  border-color: var(--loft-dark) !important; 
   background-color: rgba(243, 243, 245, 0.4) !important;
 }
 .menu-category { font-size: 0.7rem; color: var(--gold-accent); letter-spacing: 2px; font-weight: 500; }
-.menu-name { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 600; color: var(--loft-dark); }
-.menu-price { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 500; color: var(--loft-dark); }
+.menu-name { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 600; color: var(--text-dark); }
+.menu-price { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 500; color: var(--text-dark); }
 
 /* FAQs */
 .accordion-button { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--loft-dark) !important; background-color: transparent !important; padding: 28px 0; box-shadow: none !important; }
@@ -144,11 +182,8 @@ h1, h2, h3, .serif-title {
   will-change: transform, opacity;
 }
 .animate-box.fade-in-up { transform: translateY(50px); }
-.animate-box.zoom-in-crop img { transform: scale(1.15); transition: transform 2s cubic-bezier(0.16, 1, 0.3, 1); }
-
 .animate-box.is-visible { opacity: 1; }
 .animate-box.fade-in-up.is-visible { transform: translateY(0); }
-.animate-box.zoom-in-crop.is-visible img { transform: scale(1); }
 
 .delay-1 { transition-delay: 0.1s; }
 .delay-2 { transition-delay: 0.2s; }
@@ -165,7 +200,6 @@ h1, h2, h3, .serif-title {
   flex-direction: column;
   align-items: flex-end;
 }
-
 .whatsapp-btn {
   background-color: var(--loft-dark);
   color: var(--white);
@@ -188,7 +222,6 @@ h1, h2, h3, .serif-title {
   border-color: #25d366;
   transform: scale(1.05);
 }
-
 .whatsapp-btn i { font-size: 1.3rem; }
 .whatsapp-btn .btn-text {
   max-width: 0;
@@ -197,12 +230,10 @@ h1, h2, h3, .serif-title {
   transition: max-width 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s;
   opacity: 0;
 }
-
 .whatsapp-container:hover .whatsapp-btn .btn-text {
   max-width: 140px;
   opacity: 1;
 }
-
 .wa-popup {
   width: 320px;
   background-color: var(--loft-light);
@@ -215,13 +246,11 @@ h1, h2, h3, .serif-title {
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   border: 1px solid rgba(0,0,0,0.08);
 }
-
 .wa-popup.show {
   transform: scale(1) translateY(0);
   opacity: 1;
   visibility: visible;
 }
-
 .wa-popup-header { background-color: var(--loft-dark); color: var(--white); padding: 18px; }
 .wa-avatar {
   width: 38px;
@@ -240,43 +269,83 @@ h1, h2, h3, .serif-title {
   background-image: url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png');
   background-size: contain;
 }
-.wa-bubble { background-color: var(--white); border-radius: 14px; padding: 15px; font-size: 0.85rem; color: var(--text-dark); line-height: 1.5; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+.wa-bubble { background-color: var(--white); border-radius: 14px; padding: 15px; font-size: 0.85rem; color: var(--text-dark); line-height: 1.5; }
 .btn-wa { background-color: #25d366; color: var(--white) !important; border-radius: 50px; border: none; transition: background-color 0.3s; }
 .btn-wa:hover { background-color: #1ebe57; }
 
-/* ==================== ADAPTACIÓN MÓVIL DISRUPTIVA ==================== */
+/* ==================== ADAPTACIÓN MÓVIL DISRUPTIVA (TEXTO SOBRE IMAGEN) ==================== */
 @media (max-w: 767.98px) {
-  .hero-full {
-    height: auto;
-    min-height: 100vh;
-  }
-  
-  .hero-full .row, .banner-split-section .row {
-    flex-direction: column;
-  }
-
-  .hero-full .col-md-7, .banner-split-section .col-md-7 {
-    height: 350px !important;
-    width: 100%;
+  .hero-full, .banner-split-section {
+    height: 100vh;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
-  .hero-full .col-md-5, .banner-split-section .col-md-5 {
-    height: auto !important;
-    width: 100%;
-    padding: 60px 24px !important;
-  }
-
-  /* Activación del gradiente de protección solo en móviles */
-  .image-container-overlay::after {
+  /* Activamos la capa oscura para proteger el texto */
+  .hero-mobile-overlay {
     opacity: 1;
   }
 
-  /* Estilizado del texto montado en móvil sobre la imagen de fondo */
-  .hero-full .col-md-7, .banner-split-section .col-md-7 {
+  /* Forzamos a que el wrapper ocupe todo el fondo */
+  .hero-bg-wrapper, .split-bg-wrapper {
+    width: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+  }
+
+  /* El bloque de texto flota elegantemente en el centro con un filtro traslúcido */
+  .text-box-container {
     position: relative;
+    z-index: 3;
+    width: 100% !important;
+    height: 100% !important;
+    padding: 30px 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: transparent !important;
+  }
+
+  .text-wrapper-mobile {
+    background: rgba(17, 17, 18, 0.55);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 35px 25px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    text-align: center !important;
+  }
+
+  /* Forzamos tipografía visible y coherente */
+  .text-wrapper-mobile h1, 
+  .text-wrapper-mobile h2, 
+  .text-wrapper-mobile p, 
+  .text-white-mobile,
+  .text-white-sub-mobile {
+    color: #ffffff !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    text-align: center !important;
+  }
+
+  .text-subtitle-loft {
+    color: rgba(255, 255, 255, 0.8) !important;
+  }
+
+  /* Ajuste de botones en móvil */
+  .text-wrapper-mobile .btn, .w-100-mobile {
+    width: 100% !important;
+    margin-top: 10px;
+  }
+
+  .btn-mobile-white {
+    background-color: var(--white) !important;
+    color: var(--loft-dark) !important;
+    border-color: var(--white) !important;
   }
 
   .serif-title {
-    font-size: 2.2rem !important;
+    font-size: 2.3rem !important;
   }
 }

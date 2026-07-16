@@ -56,17 +56,19 @@
     </div>
   </nav>
 
-  <!-- HERO SECTION -->
+  <!-- HERO SECTION (Adaptable a móvil con texto flotante) -->
   <header id="inicio" class="hero-full container-fluid p-0 position-relative">
-    <div class="row g-0 align-items-center h-100">
-      <div class="col-md-7 h-100 overflow-hidden position-relative animate-box zoom-in-crop image-container-overlay">
-        <img src="" id="hero-img" alt="The Loft Masterpiece" class="hero-img-src">
-      </div>
-      <div class="col-md-5 h-100 d-flex flex-column justify-content-center align-items-start px-4 px-lg-5 bg-loft-light text-start text-box-space">
-        <div class="animate-box fade-in-up">
+    <div class="hero-bg-wrapper">
+      <img src="" id="hero-img" alt="The Loft Masterpiece" class="hero-img-src">
+      <div class="hero-mobile-overlay"></div>
+    </div>
+    <div class="row g-0 h-100 position-relative z-index-2">
+      <div class="col-md-7 h-100 d-none d-md-block"></div> <!-- Espaciador para escritorio -->
+      <div class="col-md-5 h-100 d-flex flex-column justify-content-center align-items-start px-4 px-lg-5 text-box-container">
+        <div class="animate-box fade-in-up text-wrapper-mobile">
           <h1 class="serif-title display-3 fw-bold mb-3 tracking-wide" id="hero-title">Cargando...</h1>
-          <p class="text-subtitle-loft text-uppercase tracking-widest mb-5" id="hero-subtitle">Cargando...</p>
-          <div class="d-flex flex-column sm-flex-row gap-3 w-100">
+          <p class="text-subtitle-loft text-uppercase tracking-widest mb-4" id="hero-subtitle">Cargando...</p>
+          <div class="d-flex flex-column gap-3 w-100">
             <a href="#" class="btn btn-loft-dark text-uppercase tracking-wider py-3 px-4 text-center text-white" id="hero-cta-1">Cargando...</a>
             <a href="#servicios" class="btn btn-loft-outline text-uppercase tracking-wider py-3 px-4 text-center" id="hero-cta-2">VER SERVICIOS</a>
           </div>
@@ -75,39 +77,43 @@
     </div>
   </header>
 
-  <!-- SPLIT BANNER (PESTAÑAS) -->
+  <!-- SPLIT BANNER PESTAÑAS (Móvil Texto Flotante) -->
   <section id="mirada" class="container-fluid p-0 position-relative banner-split-section bg-loft-dark overflow-hidden">
-    <div class="row g-0 align-items-center h-100">
-      <div class="col-md-5 order-2 order-md-1 d-flex flex-column justify-content-center p-5 text-start h-100 text-white z-index-2">
-        <div class="animate-box fade-in-up">
+    <div class="split-bg-wrapper">
+      <img src="" id="split-img" alt="Eyelashes Premium" class="split-img-src">
+      <div class="hero-mobile-overlay"></div>
+    </div>
+    <div class="row g-0 h-100 position-relative z-index-2 align-items-center">
+      <div class="col-md-5 d-flex flex-column justify-content-center p-4 p-md-5 text-start text-box-container text-white">
+        <div class="animate-box fade-in-up text-wrapper-mobile">
           <h2 class="serif-title display-2 fw-semibold tracking-wide m-0" id="split-title">Cargando...</h2>
           <p class="tracking-widest small text-secondary text-uppercase mt-2 mb-4" id="split-subtitle">Cargando...</p>
-          <a href="#" id="split-cta-lashes" class="btn btn-loft-white text-uppercase tracking-wider py-2 px-4 align-self-start">Agendar Pestañas</a>
+          <a href="#" id="split-cta-lashes" class="btn btn-loft-white text-uppercase tracking-wider py-2 px-4 align-self-start w-100-mobile">Agendar Pestañas</a>
         </div>
       </div>
-      <div class="col-md-7 order-1 order-md-2 h-100 overflow-hidden position-relative animate-box zoom-in-crop image-container-overlay">
-        <img src="" id="split-img" alt="Eyelashes Premium Section" class="split-img-src">
-      </div>
+      <div class="col-md-7 h-100 d-none d-md-block"></div>
     </div>
   </section>
 
-  <!-- SPLIT BANNER (UÑAS) -->
+  <!-- SPLIT BANNER UÑAS (Móvil Texto Flotante) -->
   <section id="uñas" class="container-fluid p-0 position-relative banner-split-section bg-loft-light overflow-hidden">
-    <div class="row g-0 align-items-center h-100">
-      <div class="col-md-7 h-100 overflow-hidden position-relative animate-box zoom-in-crop image-container-overlay">
-        <img src="" id="split-img-nails" alt="Nails Premium Section" class="split-img-src">
-      </div>
-      <div class="col-md-5 d-flex flex-column justify-content-center p-5 text-start h-100 text-dark z-index-2">
-        <div class="animate-box fade-in-up">
-          <h2 class="serif-title display-2 fw-semibold tracking-wide m-0" id="split-title-nails">Cargando...</h2>
-          <p class="tracking-widest small text-muted text-uppercase mt-2 mb-4" id="split-subtitle-nails">Cargando...</p>
-          <a href="#" id="split-cta-nails" class="btn btn-loft-dark text-uppercase tracking-wider py-2 px-4 align-self-start">Agendar Uñas</a>
+    <div class="split-bg-wrapper">
+      <img src="" id="split-img-nails" alt="Nails Premium" class="split-img-src">
+      <div class="hero-mobile-overlay"></div>
+    </div>
+    <div class="row g-0 h-100 position-relative z-index-2 align-items-center">
+      <div class="col-md-7 h-100 d-none d-md-block"></div>
+      <div class="col-md-5 d-flex flex-column justify-content-center p-4 p-md-5 text-start text-box-container text-dark">
+        <div class="animate-box fade-in-up text-wrapper-mobile">
+          <h2 class="serif-title display-2 fw-semibold tracking-wide m-0 text-white-mobile" id="split-title-nails">Cargando...</h2>
+          <p class="tracking-widest small text-muted text-uppercase mt-2 mb-4 text-white-sub-mobile" id="split-subtitle-nails">Cargando...</p>
+          <a href="#" id="split-cta-nails" class="btn btn-loft-dark btn-mobile-white text-uppercase tracking-wider py-2 px-4 align-self-start w-100-mobile">Agendar Uñas</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SERVICIOS (MENÚ DE ALTA COSTURA) -->
+  <!-- SERVICIOS -->
   <section id="servicios" class="py-100 bg-white">
     <div class="container-fluid px-lg-5">
       <div class="text-center mb-5 animate-box fade-in-up">

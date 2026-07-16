@@ -8,7 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
   setupScrollAnimations();
 });
 
-// Generador centralizado de URLs de WhatsApp con formato pro
 function getWhatsAppUrl(msg = "") {
   const baseText = msg || `Hola, me interesa agendar un espacio exclusivo en el Loft.`;
   return `https://wa.me/${CONFIG.business.phone}?text=${encodeURIComponent(baseText)}`;
@@ -33,12 +32,10 @@ function renderHeroAndSections() {
   document.getElementById("hero-subtitle").innerText = CONFIG.hero.subtitle;
   document.getElementById("hero-img").src = CONFIG.hero.image;
   
-  // CTA 1 del Hero direcciona directamente al canal de reservas de WA
   const cta1 = document.getElementById("hero-cta-1");
   cta1.innerText = CONFIG.hero.ctaText1;
   cta1.href = getWhatsAppUrl("Hola, vengo de ver su sitio web y me gustaría reservar una cita general.");
 
-  // Secciones Divididas con conversión a WhatsApp directa
   document.getElementById("split-title").innerText = CONFIG.splitBanner.title;
   document.getElementById("split-subtitle").innerText = CONFIG.splitBanner.subtitle;
   document.getElementById("split-img").src = CONFIG.splitBanner.image;
@@ -61,13 +58,19 @@ function renderServices() {
     
     return `
       <div class="col-sm-6 col-xl-3 animate-box fade-in-up ${delayClass}">
-        <div class="card loft-menu-card p-4 h-100 border-0 rounded-0 text-start d-flex flex-column justify-content-between bg-transparent">
+        <div class="card loft-menu-card p-0 h-100 border-0 rounded-0 text-start d-flex flex-column justify-content-between">
           <div>
-            <span class="menu-category tracking-widest d-block mb-2">— ${service.category}</span>
-            <h4 class="menu-name mb-3">${service.name}</h4>
-            <p class="text-muted small lh-lg mb-4">${service.desc}</p>
+            <!-- Contenedor dinámico listo para las fotos de servicios -->
+            <div class="service-img-container">
+              <img src="${service.image || '/img/placeholder-service.jpg'}" alt="${service.name}" class="service-card-img">
+            </div>
+            <div class="px-3 pb-2">
+              <span class="menu-category tracking-widest d-block mb-2">— ${service.category}</span>
+              <h4 class="menu-name mb-3">${service.name}</h4>
+              <p class="text-muted small lh-lg mb-4">${service.desc}</p>
+            </div>
           </div>
-          <div>
+          <div class="px-3 pb-4">
             <div class="d-flex justify-content-between align-items-center pt-3 border-top border-light-subtle">
               <span class="menu-price">${service.price}</span>
               <a href="${getWhatsAppUrl(service.waMessage)}" target="_blank" class="text-dark text-uppercase tracking-wider small fw-bold text-decoration-none">
@@ -137,7 +140,6 @@ function setupWhatsAppWidget() {
 
   cta.href = getWhatsAppUrl("Hola, deseo consultar los horarios disponibles para agendar una sesión personalizada.");
 
-  // Disparador elegante con retraso de 5 segundos
   setTimeout(() => {
     if (!popup.classList.contains("show")) popup.classList.add("show");
   }, 5000);
